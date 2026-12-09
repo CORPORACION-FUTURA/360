@@ -29,4 +29,4 @@ panorama_4A74318E_5BFD_829E_4185_2042D9867411.label = VENTURA ALTO LADO RIEL
 ### Descripción
 
 ### Título
-tour.name = Sin Título 2
+tour.name = CORPORACION FUTURA 360
